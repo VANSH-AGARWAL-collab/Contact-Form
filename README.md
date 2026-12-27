@@ -30,7 +30,7 @@ An accessible HTML5 contact form built with semantic HTML, properly associated l
 
 ## Project Purpose
 
-Built as part of the (https://roadmap.sh/projects/contact-form) to practice creating accessible and functional HTML forms without using CSS or JavaScript.
+Built as part of the [roadmap.sh Contact Form Project](https://roadmap.sh/projects/contact-form) to practice creating accessible and functional HTML forms without using CSS or JavaScript.
 
 ## Note
 
@@ -39,6 +39,3 @@ This project does not include a backend. The form is configured with a placehold
 ## Author
 
 Vansh Agarwal
-
-## Project URL
-(https://roadmap.sh/projects/contact-form)
